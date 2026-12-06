@@ -1,9 +1,9 @@
 cask "danywhere" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.9.2"
-  sha256 arm:   "e66db97d8877f5951edbc40172bcf6cf223b8fd2087e185da267ab5a9a23e895",
-         intel: "651d50defb66029de47ecba649552c25b19971b1be32189893fb961923b78dff"
+  version "0.9.3"
+  sha256 arm:   "978150227e11eff6e9f637d851a231defc17791de997ca66b58dcf19f3521b89",
+         intel: "e6999c00af37e35f58c8adf5da3bb79f184c8524a3b20546a886edf1feceabee"
 
   url "https://github.com/yaccob/DanyWhere/releases/download/danywhere-v#{version}/DanyWhere_#{version}_#{arch}.dmg"
   name "DanyWhere"
